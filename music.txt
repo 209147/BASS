@@ -1,53 +1,53 @@
 歌名：BLACK ICE
 小字：JAREK
-照片：
+照片：https://i.meee.com.tw/DrNgZPx.webp
 音樂：https://209147.github.io/music/Black%20Ice.mp3
 歌詞：https://209147.github.io/music/Black%20Ice.lrc
 ---
 歌名：REDLINE
 小字：JAY
-照片：
+照片：https://i.meee.com.tw/yPxcCxI.webp
 音樂：https://209147.github.io/music/Redline.mp3
 歌詞：https://209147.github.io/music/Redline.lrc
 ---
 歌名：CATCH ME IF YOU CAN
 小字：IAN
-照片：
+照片：https://i.meee.com.tw/q0Jnjfz.webp
 音樂：https://209147.github.io/music/Catch%20Me%20If%20You%20Can.mp3
 歌詞：https://209147.github.io/music/Catch%20Me%20If%20You%20Can.lrc
 ---
 歌名：GRAVITY
 小字：RON
-照片：
+照片：https://i.meee.com.tw/lmt3ngs.webp
 音樂：https://209147.github.io/music/Gravity.mp3
 歌詞：https://209147.github.io/music/Gravity.lrc
 ---
 歌名：VELVET
 小字：NOEL
-照片：
+照片：https://i.meee.com.tw/q0Jnjfz.webp
 音樂：https://209147.github.io/music/Velvet.mp3
 歌詞：https://209147.github.io/music/Velvet.lrc
 ---
 歌名：逆光前行
 小字：歲嵐
-照片：
+照片：https://i.meee.com.tw/lmt3ngs.webp
 音樂：https://209147.github.io/music/003.mp3
 歌詞：https://209147.github.io/music/003.lrc
 ---
 歌名：IN YOUR ORBIT
 小字：歲嵐
-照片：
+照片：https://i.meee.com.tw/DrNgZPx.webp
 音樂：https://209147.github.io/music/IN_YOUR_ORBIT.mp3
 歌詞：https://209147.github.io/music/IN_YOUR_ORBIT.lrc
 ---
 歌名：ON REPEAT
 小字：歲嵐
-照片：
+照片：https://i.meee.com.tw/yPxcCxI.webp
 音樂：https://209147.github.io/music/ON%20REPEAT.mp3
 歌詞：https://209147.github.io/music/ON%20REPEAT.lrc
 ---
 歌名：AFTER DARK
 小字：S0BER
-照片：
+照片：https://i.meee.com.tw/lmt3ngs.webp
 音樂：https://209147.github.io/music/AFTER_DARK.mp3
 歌詞：https://209147.github.io/music/AFTER_DARK.lrc
