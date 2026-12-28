@@ -1,66 +1,14 @@
-歌名：BLACK ICE
-歌手：JAREK
-小字：
-測試一下
-123
-456
-789
-照片：https://i.meee.com.tw/DrNgZPx.webp
-音樂：https://209147.github.io/music/Black%20Ice.mp3
-歌詞：https://209147.github.io/music/Black%20Ice.lrc
----
-歌名：REDLINE
-歌手：JAY
-小字：
-照片：https://i.meee.com.tw/yPxcCxI.webp
-音樂：https://209147.github.io/music/Redline.mp3
-歌詞：https://209147.github.io/music/Redline.lrc
----
-歌名：CATCH ME IF YOU CAN
-歌手：IAN
-小字：
-照片：https://i.meee.com.tw/q0Jnjfz.webp
-音樂：https://209147.github.io/music/Catch%20Me%20If%20You%20Can.mp3
-歌詞：https://209147.github.io/music/Catch%20Me%20If%20You%20Can.lrc
----
-歌名：GRAVITY
-歌手：RON
-小字：
-照片：https://i.meee.com.tw/lmt3ngs.webp
-音樂：https://209147.github.io/music/Gravity.mp3
-歌詞：https://209147.github.io/music/Gravity.lrc
----
-歌名：VELVET
-歌手：NOEL
-小字：
-照片：https://i.meee.com.tw/q0Jnjfz.webp
-音樂：https://209147.github.io/music/Velvet.mp3
-歌詞：https://209147.github.io/music/Velvet.lrc
----
-歌名：逆光前行
-歌手：歲嵐
-小字：
-照片：https://i.meee.com.tw/lmt3ngs.webp
-音樂：https://209147.github.io/music/003.mp3
-歌詞：https://209147.github.io/music/003.lrc
----
-歌名：IN YOUR ORBIT
-歌手：歲嵐
-小字：
-照片：https://i.meee.com.tw/DrNgZPx.webp
-音樂：https://209147.github.io/music/IN_YOUR_ORBIT.mp3
-歌詞：https://209147.github.io/music/IN_YOUR_ORBIT.lrc
----
-歌名：ON REPEAT
-歌手：歲嵐
-小字：
-照片：https://i.meee.com.tw/yPxcCxI.webp
-音樂：https://209147.github.io/music/ON%20REPEAT.mp3
-歌詞：https://209147.github.io/music/ON%20REPEAT.lrc
----
-歌名：AFTER DARK
-歌手：S0BER
-小字：
-照片：https://i.meee.com.tw/lmt3ngs.webp
-音樂：https://209147.github.io/music/AFTER_DARK.mp3
-歌詞：https://209147.github.io/music/AFTER_DARK.lrc
+[
+  {
+    "title": "暮色經年",
+    "artist": "雙城之下",
+    "cover": "",
+    "url": ""
+  },
+  {
+    "title": "第二首歌曲",
+    "artist": "雙城之下",
+    "cover": "",
+    "url": ""
+  }
+]
