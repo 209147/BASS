@@ -33,7 +33,9 @@
 #ssGate #ssMusic .ssm-status{text-align:center}
 #ssGate #ssMusic .ssm-retry{font-size:12px!important}
 #ssGate#ssGate>#ssMusicTab[data-music-playing]{color:#d9c39d!important}
-#ssGate#ssGate>#ssMusicTab[data-music-playing] svg{filter:drop-shadow(0 0 4px #d9c39d80)}
+#ssGate#ssGate>#ssMusicTab[data-music-playing] svg{filter:drop-shadow(0 0 4px #d9c39d80);animation:ssmNavNoteFloat 2.8s ease-in-out infinite}
+@keyframes ssmNavNoteFloat{0%,100%{transform:translateY(1px)}50%{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){#ssGate#ssGate>#ssMusicTab[data-music-playing] svg{animation:none!important}}
 @media(max-width:600px){#ssGate #ssMusic .ssm-shell{gap:12px}#ssGate #ssMusic .ssm-now{gap:12px}#ssGate #ssMusic .ssm-art{width:72px}#ssGate #ssMusic .ssm-title{font-size:16px}#ssGate #ssMusic .ssm-list{max-height:180px}#ssGate#ssGate #ssMusic .ssm-track{grid-template-columns:22px minmax(0,1fr) minmax(0,.5fr) 18px;gap:5px}}
 
 /* Compact cover-free player / playing indicators */
