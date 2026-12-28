@@ -33,9 +33,12 @@
 #ssGate #ssMusic .ssm-status{text-align:center}
 #ssGate #ssMusic .ssm-retry{font-size:12px!important}
 #ssGate#ssGate>#ssMusicTab[data-music-playing]{color:#d9c39d!important}
-#ssGate#ssGate>#ssMusicTab[data-music-playing] svg{filter:drop-shadow(0 0 4px #d9c39d80);animation:ssmNavNoteFloat 2.8s ease-in-out infinite}
-@keyframes ssmNavNoteFloat{0%,100%{transform:translateY(1px)}50%{transform:translateY(-3px)}}
-@media(prefers-reduced-motion:reduce){#ssGate#ssGate>#ssMusicTab[data-music-playing] svg{animation:none!important}}
+#ssGate#ssGate>#ssMusicTab>svg{overflow:visible}
+#ssGate#ssGate>#ssMusicTab>svg path+path{display:none}
+#ssGate#ssGate>#ssMusicTab[data-music-playing]>svg{filter:drop-shadow(0 0 4px #d9c39d80)}
+#ssGate#ssGate>#ssMusicTab[data-music-playing]>svg path+path{display:block;stroke-width:.9;transform-box:fill-box;transform-origin:center;animation:ssmNavNotePulse 3s ease-out infinite}
+@keyframes ssmNavNotePulse{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(1.75);opacity:0}}
+@media(prefers-reduced-motion:reduce){#ssGate#ssGate>#ssMusicTab[data-music-playing]>svg path+path{display:none!important;animation:none!important}}
 @media(max-width:600px){#ssGate #ssMusic .ssm-shell{gap:12px}#ssGate #ssMusic .ssm-now{gap:12px}#ssGate #ssMusic .ssm-art{width:72px}#ssGate #ssMusic .ssm-title{font-size:16px}#ssGate #ssMusic .ssm-list{max-height:180px}#ssGate#ssGate #ssMusic .ssm-track{grid-template-columns:22px minmax(0,1fr) minmax(0,.5fr) 18px;gap:5px}}
 
 /* Compact cover-free player / playing indicators */
@@ -53,3 +56,7 @@
 #ssGate#ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic #ssm-play::after{animation-delay:1.6s!important}
 @keyframes ssmRadiate{0%{transform:scale(1);opacity:.65}80%,100%{transform:scale(1.48);opacity:0}}
 @media(prefers-reduced-motion:reduce){#ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic .ssm-current .ssm-track-mark::after{animation:none!important}#ssGate#ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic #ssm-play::before,#ssGate#ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic #ssm-play::after{animation:none!important;opacity:0!important}}
+
+/* Keep the More credit circle visually equal to a 54px author avatar. */
+#ssGate#ssGate .material-credit-more-circle{width:54px!important;height:54px!important;box-sizing:border-box!important;line-height:52px!important}
+#ssGate#ssGate button.material-credit-more:is(:hover,:active,:focus-visible) .material-credit-more-circle{outline-offset:-2px!important}
