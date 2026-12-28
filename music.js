@@ -143,8 +143,7 @@
   for(const event of ['play','playing','pause','timeupdate','loadedmetadata','durationchange','ended'])audio.addEventListener(event,sync);
   audio.addEventListener('ended',()=>{
     if(repeat) { audio.currentTime=0; start(); }
-    else if(shuffle || index<tracks.length-1) move(1);
-    else { audio.currentTime=0; sync(); }
+    else move(1);
   });
   audio.addEventListener('error',()=>{if(index>=0){starting=false; setStatus('無法載入此歌曲，請確認音樂網址。');sync();}});
   async function load() {
@@ -172,6 +171,4 @@
   retry.addEventListener('click',load);
   sync();load();
 })();
-
-
 
