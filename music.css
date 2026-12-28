@@ -42,7 +42,7 @@
 #ssGate #ssMusic .ssm-artist:empty{display:none}
 #ssGate #ssMusic .ssm-track-mark{display:grid;place-items:center;width:20px;height:20px;line-height:1}
 #ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic .ssm-current .ssm-track-mark svg{display:none!important}
-#ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic .ssm-current .ssm-track-mark::after{content:"♫";display:block;color:#d9c39d;font:18px/1 "Segoe UI Symbol",sans-serif;text-shadow:0 0 5px #d9c39d55;animation:ssmNoteFloat 1.8s ease-in-out infinite;pointer-events:none}
+#ssGate:has(>#ssMusicTab[data-music-playing]) #ssMusic .ssm-current .ssm-track-mark::after{content:"♪";display:block;color:#d9c39d;font:18px/1 "Segoe UI Symbol",sans-serif;text-shadow:0 0 5px #d9c39d55;animation:ssmNoteFloat 1.8s ease-in-out infinite;pointer-events:none}
 @keyframes ssmNoteFloat{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
 #ssGate#ssGate #ssMusic #ssm-play{position:relative!important;isolation:isolate;overflow:visible!important;box-shadow:0 0 12px #b6a58b30!important}
 #ssGate#ssGate #ssMusic #ssm-play:hover{box-shadow:0 0 17px #d9c39d55!important}
