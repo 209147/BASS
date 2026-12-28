@@ -38,69 +38,38 @@
     try { const u = new URL(value.trim(), base); return u.protocol === 'https:' ? u.href : ''; } catch { return ''; }
   };
 
-  // Mutual exclusion with existing HTML audio, including accessible game frames.
-  // New story playback takes priority; a user may restart the playlist explicitly.
-  const docs = new WeakSet(), frames = new WeakSet(), media = new Set();
+  // Independent playlist: do not inspect, alter or pause any other audio.
   let starting = false, autoPending = false;
-  function storyPlaying() {
-    for (const a of media) { try { if (!a.paused && !a.ended) return true; } catch {} }
-    return false;
-  }
   function autoRetry(e) {
-    if (!e.isTrusted || !autoPending || index < 0 || starting || storyPlaying()) return;
-    if (root.contains(e.target) || (e.type==='keydown' && !['Enter',' ','Spacebar'].includes(e.key))) return;
+    if (!e.isTrusted || !autoPending || index < 0 || starting) return;
+    if (e.target?.closest?.('#ssm-play,#ssm-prev,#ssm-next,.ssm-track')) return;
+    if (e.type==='keydown' && !['Enter',' ','Spacebar'].includes(e.key)) return;
     autoPending=false;
     start(true);
   }
-  function isOther(a) { return a && a !== audio && a.tagName === 'AUDIO'; }
-  function storyStarts(a) {
-    if (!isOther(a)) return;
-    media.add(a);
-    autoPending=false;
-    if (starting || !audio.paused) {
-      starting = false; ++playToken; audio.pause();
-      setStatus('劇情音樂已開始，播放器暫停。');
+  // Allow the first user interaction in the page or an accessible game frame.
+  const gestureDocs = new WeakSet(), gestureFrames = new WeakSet();
+  function bindGestures(d) {
+    if (!d?.documentElement || gestureDocs.has(d)) return;
+    gestureDocs.add(d);
+    d.addEventListener('click',autoRetry,true);
+    d.addEventListener('keydown',autoRetry,true);
+    function watch(f) {
+      if (gestureFrames.has(f)) return;
+      gestureFrames.add(f);
+      const attach=()=>{try{bindGestures(f.contentDocument);}catch{}};
+      f.addEventListener('load',attach);attach();
     }
-  }
-  function watchFrame(frame) {
-    if (frames.has(frame)) return;
-    frames.add(frame);
-    const attach = () => { try { bind(frame.contentDocument); } catch {} };
-    frame.addEventListener('load', attach); attach();
-  }
-  function bind(d) {
-    if (!d || !d.defaultView || docs.has(d)) return;
-    docs.add(d);
-    const w = d.defaultView;
-    try {
-      const proto = w.HTMLMediaElement.prototype, nativePlay = proto.play;
-      proto.play = function(...args) {
-        if (isOther(this)) storyStarts(this);
-        return nativePlay.apply(this,args);
-      };
-    } catch {}
-    d.addEventListener('click', autoRetry, true);
-    d.addEventListener('keydown', autoRetry, true);
-    d.addEventListener('play', e => { if (!e.target.paused) storyStarts(e.target); }, true);
-    d.addEventListener('playing', e => { if (!e.target.paused) storyStarts(e.target); }, true);
     function scan(n) {
-      if (!n?.querySelectorAll) return;
-      if (isOther(n)) media.add(n);
-      if (n.tagName === 'IFRAME') watchFrame(n);
-      n.querySelectorAll('audio').forEach(a => { if(isOther(a)) media.add(a); });
-      n.querySelectorAll('iframe').forEach(watchFrame);
+      if (n?.tagName==='IFRAME') watch(n);
+      n?.querySelectorAll?.('iframe').forEach(watch);
     }
     scan(d);
-    new w.MutationObserver(records => {
-      for (const r of records) for (const n of r.addedNodes) scan(n);
+    new d.defaultView.MutationObserver(rs=>{
+      for(const r of rs)for(const n of r.addedNodes)scan(n);
     }).observe(d.documentElement,{childList:true,subtree:true});
   }
-  bind(document);
-  function pauseStory() {
-    for (const a of media) {
-      try { a.pause(); } catch {}
-    }
-  }
+  bindGestures(document);
   function sync() {
     const playing = !audio.paused && !audio.ended;
     play.innerHTML = svg(playing?'pause':'play');
@@ -144,12 +113,7 @@
   async function start(automatic=false) {
     if(index<0) return;
     autoPending=false;
-    if(automatic && storyPlaying()) {
-      setStatus('劇情音樂播放中，可手動開始播放清單。');
-      return;
-    }
     const token=++playToken;
-    if(!automatic) pauseStory();
     starting=true; setStatus('');
     try {
       await audio.play();
@@ -208,3 +172,6 @@
   retry.addEventListener('click',load);
   sync();load();
 })();
+
+
+
