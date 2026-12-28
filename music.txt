@@ -17,6 +17,6 @@
     "title": "Never Owed the World",
     "artist": "",
     "cover": "",
-    "url": "https://209147.github.io/music/Never%20Owed%20the%20World.mp3"
+    "url": "https://209147.github.io/BASS/Never%20Owed%20the%20World.mp3"
   }
 ]
