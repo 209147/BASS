@@ -10,9 +10,7 @@
     "artist": "",
     "cover": "",
     "url": "https://209147.github.io/music/Nothing%20Comes%20For%20Free.mp3"
-  }
-]
-,
+  },
   {
     "title": "Never Owed the World",
     "artist": "",
