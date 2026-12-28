@@ -1,0 +1,37 @@
+/* Scoped BASS / 暮色經年 music player */
+#ssGate #ssMusic{grid-column:1/-1;min-width:0;width:100%;color:#ded8ce;font-family:"Noto Serif TC",serif;box-sizing:border-box}
+#ssGate #ssMusic[hidden]{display:none!important}
+#ssGate #ssMusic .ssm-shell{max-width:620px;margin:auto;display:grid;gap:15px;padding:2px 0;min-width:0}
+#ssGate #ssMusic .ssm-now{display:flex;gap:18px;align-items:center;min-width:0}
+#ssGate #ssMusic .ssm-art{position:relative;display:grid;place-items:center;width:100px;aspect-ratio:1;flex:none;background:linear-gradient(145deg,#29353d,#161d23);border:1px solid #a9957955;border-radius:8px;overflow:hidden}
+#ssGate #ssMusic .ssm-art>svg{width:53%;height:53%;color:#b6a58b}
+#ssGate #ssMusic .ssm-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#ssGate #ssMusic .ssm-meta{flex:1;min-width:0;display:grid;gap:6px}
+#ssGate #ssMusic .ssm-title{font-size:19px;font-weight:600;color:#f1ece3;overflow-wrap:anywhere;letter-spacing:.06em}
+#ssGate #ssMusic .ssm-artist,#ssGate #ssMusic .ssm-times,#ssGate #ssMusic .ssm-status{color:#b5b5af;font-size:12px;line-height:1.6}
+#ssGate #ssMusic .ssm-times{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+#ssGate #ssMusic input[type=range]{appearance:none;-webkit-appearance:none;display:block;width:100%;height:4px;min-height:0;margin:8px 0;padding:0;border:0;border-radius:10px;background:#59636b;outline-offset:5px;accent-color:#c3b191}
+#ssGate #ssMusic .ssm-seek{background:linear-gradient(to right,#bca98a var(--ssm-fill,0%),#59636b var(--ssm-fill,0%))!important}
+#ssGate #ssMusic input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:11px;height:11px;border-radius:50%;background:#d6c8af;border:0}
+#ssGate #ssMusic input[type=range]::-moz-range-thumb{width:11px;height:11px;border-radius:50%;background:#d6c8af;border:0}
+#ssGate #ssMusic .ssm-controls{display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,24px)}
+#ssGate#ssGate #ssMusic .ssm-controls button{display:grid!important;place-items:center;width:37px!important;height:37px!important;min-width:0!important;flex:none;padding:0!important;border:1px solid transparent!important;border-radius:50%!important;background:transparent!important;color:#c9c9c4!important;transition:background .3s,color .3s,border-color .3s!important}
+#ssGate#ssGate #ssMusic .ssm-controls button:hover,#ssGate#ssGate #ssMusic .ssm-controls button[aria-pressed=true]{color:#e3cb9f!important;background:#a9957917!important;border-color:#a9957955!important}
+#ssGate#ssGate #ssMusic #ssm-play{width:48px!important;height:48px!important;border-color:#a99579!important;color:#efe8dd!important;background:#a9957910!important}
+#ssGate #ssMusic button svg,#ssGate #ssMusic .ssm-volume svg{width:21px;height:21px;pointer-events:none;display:block}
+#ssGate #ssMusic button:disabled{opacity:.38!important}
+#ssGate #ssMusic .ssm-volume{display:flex;align-items:center;gap:10px;justify-content:center;color:#b6a58b;font-size:11px}
+#ssGate #ssMusic .ssm-volume input{max-width:130px}
+#ssGate #ssMusic .ssm-volume span{min-width:34px;text-align:right}
+#ssGate #ssMusic .ssm-list{border-top:1px solid #a9957930;max-height:240px;overflow:auto;scrollbar-width:thin}
+#ssGate#ssGate #ssMusic .ssm-track{display:grid!important;grid-template-columns:26px minmax(0,1fr) minmax(0,.55fr) 20px;align-items:center;gap:9px;padding:11px 6px!important;border:0!important;border-bottom:1px solid #a9957927!important;background:transparent!important;text-align:left!important;color:#c9c9c4!important;width:100%!important;letter-spacing:0!important}
+#ssGate #ssMusic .ssm-num,#ssGate #ssMusic .ssm-track-artist{font-size:11px;color:#a8aaa7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ssGate #ssMusic .ssm-track-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#ssGate #ssMusic .ssm-track-mark svg{width:15px;height:15px}
+#ssGate#ssGate #ssMusic .ssm-track:is(:hover,.ssm-current){color:#e1c9a1!important;background:#a9957912!important}
+#ssGate #ssMusic .ssm-status:empty,#ssGate #ssMusic .ssm-list:empty{display:none}
+#ssGate #ssMusic .ssm-status{text-align:center}
+#ssGate #ssMusic .ssm-retry{font-size:12px!important}
+#ssGate#ssGate>#ssMusicTab[data-music-playing]{color:#d9c39d!important}
+#ssGate#ssGate>#ssMusicTab[data-music-playing] svg{filter:drop-shadow(0 0 4px #d9c39d80)}
+@media(max-width:600px){#ssGate #ssMusic .ssm-shell{gap:12px}#ssGate #ssMusic .ssm-now{gap:12px}#ssGate #ssMusic .ssm-art{width:72px}#ssGate #ssMusic .ssm-title{font-size:16px}#ssGate #ssMusic .ssm-list{max-height:180px}#ssGate#ssGate #ssMusic .ssm-track{grid-template-columns:22px minmax(0,1fr) minmax(0,.5fr) 18px;gap:5px}}
