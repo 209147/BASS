@@ -6,6 +6,12 @@
     "url": "https://209147.github.io/music/%E6%9A%AE%E8%89%B2%E7%B6%93%E5%B9%B4.mp3"
   },
   {
+    "title": "偏愛無解",
+    "artist": "",
+    "cover": "",
+    "url": "https://209147.github.io/BASS/%E5%81%8F%E6%84%9B%E7%84%A1%E8%A7%A3.mp3"
+  },
+  {
     "title": "Nothing Comes For Free",
     "artist": "",
     "cover": "",
