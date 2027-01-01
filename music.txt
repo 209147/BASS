@@ -11,6 +11,12 @@
     "cover": "",
     "url": "https://209147.github.io/BASS/%E5%81%8F%E6%84%9B%E7%84%A1%E8%A7%A3.mp3"
   },
+    {
+    "title": "一身風流債",
+    "artist": "",
+    "cover": "",
+    "url": "https://209147.github.io/BASS/%E4%B8%80%E8%BA%AB%E9%A2%A8%E6%B5%81%E5%82%B5.mp3"
+  },
   {
     "title": "Nothing Comes For Free",
     "artist": "",
