@@ -28,5 +28,11 @@
     "artist": "",
     "cover": "",
     "url": "https://209147.github.io/BASS/Never%20Owed%20the%20World.mp3"
+  },
+  {
+    "title": "Born Rotten",
+    "artist": "",
+    "cover": "",
+    "url": "https://209147.github.io/BASS/Born%20Rotten.mp3"
   }
 ]
